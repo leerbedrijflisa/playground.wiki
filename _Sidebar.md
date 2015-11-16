@@ -1,10 +1,10 @@
 Reference manual
 
-  * [`/exams`](Exams)
-    * [`GET`](Exams.GET)
-    * [`POST`](Exams.POST)
-    * [`PATCH`](Exams.PATCH)
-    * [`DELETE`](Exams.DELETE)
+  * [`GET /exams/`](Exams.GET.All)
+  * [`GET /exams/{subject}/{cohort}/{name}`](Exams.GET.Single)
+  * [`POST /exams/{subject}/{cohort}` ](Exams.POST)
+  * [`PATCH /exams/{subject/{cohort}/{name}`](Exams.PATCH)
+  * [`DELETE /exams/{subject}/{cohort}/{name}`](Exams.DELETE)
   * [`/assessments`](Assessments)
     * [`GET`](Assessments.GET)
     * [`POST`](Assessments.POST)
