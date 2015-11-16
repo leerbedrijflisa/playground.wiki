@@ -1,4 +1,5 @@
-* Reference manual
+Reference manual
+
   * [`/exams`](Exams)
     * [`GET`](Exams.GET)
     * [`POST`](Exams.POST)
