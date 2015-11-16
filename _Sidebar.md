@@ -1,12 +1,11 @@
-**SQL**
-* Programmer's guide
-  * Why not use Enity Framework?
-  * Selecting data
 * Reference manual
-  * QueryRunner
-
-**Web API**
-* Reference manual
-  * [Home](Home)
-  * [Another Page](Another-page)
-  * [`Dot.Page`](Dot.Page)
+  * [exams](Exams)
+    * [`GET`](Exams.GET)
+    * [`POST`](Exams.POST)
+    * [`PATCH`](Exams.PATCH)
+    * [`DELETE`](Exams.DELETE)
+  * [assessments](Assessments)
+    * [`GET`](Assessments.GET)
+    * [`POST`](Assessments.POST)
+    * [`PATCH`](Assessments.PATCH)
+    * [`DELETE`](Assessments.DELETE)
