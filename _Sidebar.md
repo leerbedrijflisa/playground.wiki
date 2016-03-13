@@ -1,5 +1,10 @@
-Reference manual
+**Reference manual**
 
+* Exams
+  * [`GET` all](Exams.GET.All)
+  * [`GET` single](Exams.GET.Single)
+
+Bla
   * [`GET /exams/`](Exams.GET.All)
   * [`GET /exams/{subject}/{cohort}/{name}`](Exams.GET.Single)
   * [`POST /exams/{subject}/{cohort}` ](Exams.POST)
