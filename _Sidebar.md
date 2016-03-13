@@ -1,10 +1,10 @@
-**Reference manual**
+**API reference**
 
 * Exams
   * [`GET` all](Exams.GET.All)
   * [`GET` single](Exams.GET.Single)
 
-Bla
+** API Reference**
   * [`GET /exams/`](Exams.GET.All)
   * [`GET /exams/{subject}/{cohort}/{name}`](Exams.GET.Single)
   * [`POST /exams/{subject}/{cohort}` ](Exams.POST)
